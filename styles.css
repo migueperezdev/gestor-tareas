@@ -1,0 +1,161 @@
+/* styles.css */
+
+:root {
+    --color-primary: #d4a373;
+    --color-primary-dark: #b07d48;
+    --color-background-start: #2d4a32;
+    --color-background-end: #6b8e23;
+    --color-surface: #f8f4e8;
+    --color-task: #e9edcf;
+    --color-border: #cbd5aa;
+    --color-text: #34412a;
+    --color-danger: #a44a3f;
+    --color-danger-dark: #78352e;
+    --color-white: #ffffff;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos generales */
+body {
+    font-family: 'Poppins', 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, var(--color-background-start) 0%, var(--color-background-end) 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    color: var(--color-white);
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Contenedor principal */
+main {
+    max-width: 600px;
+    margin: 0 auto;
+    background: var(--color-surface);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Sección de añadir tarea */
+.add-task {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid var(--color-border);
+    border-radius: 10px;
+    font-size: 16px;
+    color: var(--color-text);
+    background: var(--color-white);
+}
+
+#taskInput:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+#addButton {
+    padding: 12px 24px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#addButton:hover {
+    background: var(--color-primary-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+#addButton:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Lista de tareas */
+.task-list h2 {
+    color: var(--color-text);
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+#taskList {
+    list-style: none;
+}
+
+#taskList li {
+    background: var(--color-task);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+#taskList li:hover {
+    transform: translateX(5px);
+}
+
+#taskList li span {
+    flex: 1;
+    cursor: pointer;
+}
+
+#taskList li.completed span {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.delete-btn {
+    background: var(--color-danger);
+    color: var(--color-white);
+    border: none;
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.delete-btn:hover {
+    background: var(--color-danger-dark);
+}
+
+/* Botón Limpiar completadas */
+#clearCompletedButton {
+    margin-top: 16px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: var(--color-white);
+    margin-top: 30px;
+    opacity: 0.8;
+}

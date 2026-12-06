@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Gestor de Tareas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📝 Mis Tareas </h1>
+        <p>
+            Un gestor de tareas web que te ayuda a organizar tus tareas pendientes.<br>
+            Puedes añadir tareas, marcarlas como completadas y eliminarlas.
+        </p>
+    </header>
+
+    <main>
+
+        <section class="add-task">
+            <input type="text" id="taskInput" placeholder="Escribe una tarea...">
+            <button id="addButton">Añadir</button>
+        </section>
+
+        <section class="task-list">
+            <h2>Tareas pendientes (<span id="pendingCount">0</span>)</h2>
+
+            <label for="taskFilter">Filtrar tareas</label>
+            <select id="taskFilter">
+                <option value="all" selected>Mostrar todas</option>
+                <option value="pending">Solo pendientes</option>
+                <option value="completed">Solo completadas</option>
+            </select>
+
+            <ul id="taskList">
+                <!-- Las tareas aparecerán aquí -->
+            </ul>
+
+            <button type="button" id="clearCompletedButton" class="delete-btn" disabled>
+                Limpiar completadas
+            </button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Creado con ayuda de IA 🤖</p>
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
